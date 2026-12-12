@@ -33,6 +33,6 @@
   <rect x="24" y="30" width="8" height="8" rx="2" fill="#3fb950"/>
   <text x="40" y="39" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="700" font-size="18" fill="#f0f6fc">openhuman</text>
   <text x="24" y="72" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="400" font-size="14" fill="#c9d1d9">Merged PRs in core agent</text><text x="24" y="93" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="400" font-size="14" fill="#c9d1d9">orchestrator, search tools, and</text><text x="24" y="114" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="400" font-size="14" fill="#c9d1d9">engine traces.</text>
-  <text x="24" y="152" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">Rust  ·  ★ 42.6k</text>
+  <text x="24" y="152" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">Rust  ·  ★ 43.1k</text>
 </g>
 </g></svg>
