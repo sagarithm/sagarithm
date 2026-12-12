@@ -403,9 +403,9 @@ def heatmap(data, theme_name):
 # ---- 5 · Repo Cards & Section Titles ----------------------------------------
 REPO_W, REPO_H = 880 / 3 - 8, 176
 REPOS = [
-    ("sagarithm-kit", "Cross-agent software engineering framework for AI coding agents.", "TypeScript", "tech", 18),
-    ("clint", "Automates intelligent lead generation and outreach workflows at scale.", "Python", "studio", 33),
-    ("openhuman", "Merged PRs in core agent orchestrator, search tools, and engine traces.", "Rust", "oss", 42621),
+    ("sagarithm-kit", "Cross-agent software engineering framework for AI coding agents.", "TypeScript", "tech", 24),
+    ("clint", "Automates intelligent lead generation and outreach workflows at scale.", "Python", "studio", 35),
+    ("openhuman", "Merged PRs in core agent orchestrator, search tools, and engine traces.", "Rust", "oss", 43121),
 ]
 
 def repo_card(i, name, desc, lang, color_key, stars, theme_name):
