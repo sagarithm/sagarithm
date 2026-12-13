@@ -1,17 +1,17 @@
 {
   "user": "sagarithm",
-  "fetched_at": "2026-12-12T22:08:50.014589+00:00",
-  "total_contributions": 12536,
-  "active_days": 370,
+  "fetched_at": "2026-12-13T21:32:00.176041+00:00",
+  "total_contributions": 12507,
+  "active_days": 364,
   "current_streak": {
-    "length": 183,
+    "length": 184,
     "start": "2026-06-13",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "longest_streak": {
-    "length": 187,
-    "start": "2025-12-07",
-    "end": "2026-06-11"
+    "length": 184,
+    "start": "2026-06-13",
+    "end": "2026-12-13"
   },
   "best_day": {
     "date": "2026-11-26",
@@ -21,7 +21,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 341
+      "total": 271
     },
     {
       "month": "2026-01",
@@ -33,7 +33,7 @@
     },
     {
       "month": "2026-03",
-      "total": 1340
+      "total": 1338
     },
     {
       "month": "2026-04",
@@ -69,45 +69,10 @@
     },
     {
       "month": "2026-12",
-      "total": 123
+      "total": 166
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-09",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-11",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-12",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 10,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 12,
@@ -530,7 +495,7 @@
     },
     {
       "date": "2026-03-08",
-      "count": 78,
+      "count": 76,
       "level": 3
     },
     {
@@ -1925,8 +1890,13 @@
     },
     {
       "date": "2026-12-12",
-      "count": 3,
+      "count": 4,
       "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 42,
+      "level": 2
     }
   ]
 }
