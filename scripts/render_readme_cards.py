@@ -293,7 +293,7 @@ def activity(data, theme_name):
     t = THEMES[theme_name]
     h = 340
     monthly = data["monthly"][-12:]
-    best = max(monthly[:-1] or monthly, key=lambda m: m["total"])
+    best = max(monthly, key=lambda m: m["total"])
     top = max(1, best["total"])
     x0, x1, base, maxh, gap = 40, 600, 292, 140, 10
     bw = (x1 - x0 - gap * (len(monthly) - 1)) / len(monthly)
@@ -301,7 +301,7 @@ def activity(data, theme_name):
     for i, m in enumerate(monthly):
         partial = i == len(monthly) - 1
         is_best = m is best
-        bh = max(4, round(m["total"] / top * maxh))
+        bh = min(maxh, max(4, round(m["total"] / top * maxh)))
         x = x0 + i * (bw + gap)
         fill = t["tech"] if is_best else (t["activity_bar_partial"] if partial else t["activity_bar_default"])
         label = datetime.date.fromisoformat(m["month"] + "-01").strftime("%b")
