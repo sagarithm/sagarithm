@@ -339,7 +339,7 @@ def activity(data, theme_name):
     body = f"""
 <rect width="{W}" height="{h}" rx="14" fill="{t['bg']}"/>
 {border}
-<text class="f" {d(1.9)} x="40" y="58" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{t['muted']}">THE LAST 12 MONTHS ON GITHUB</text>
+<text class="f" {d(1.9)} x="40" y="58" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{t['muted']}">ROLLING 12 MONTHS &#8226; 2026&#8211;2027</text>
 <text class="r" {d(2.0)} x="38" y="114" font-family="{SERIF}" font-weight="300" font-size="52" fill="{t['ink']}">{data["total_contributions"]:,} <tspan font-weight="600" font-style="italic">contributions</tspan></text>
 {''.join(bars)}
 {''.join(side)}
@@ -403,7 +403,7 @@ def heatmap(data, theme_name):
 # ---- 5 · Repo Cards & Section Titles ----------------------------------------
 REPO_W, REPO_H = 880 / 3 - 8, 176
 REPOS = [
-    ("sagarithm-kit", "Cross-agent software engineering framework for AI coding agents.", "TypeScript", "tech", 24),
+    ("opensource", "Live auto-synced portfolio of external OSS PRs, issues, and case studies.", "Python", "tech", 18),
     ("clint", "Automates intelligent lead generation and outreach workflows at scale.", "Python", "studio", 35),
     ("openhuman", "Merged PRs in core agent orchestrator, search tools, and engine traces.", "Rust", "oss", 43121),
 ]
@@ -456,7 +456,7 @@ if __name__ == "__main__":
 
     # Legacy fallback mirrors for direct links
     for name in ["hero", "heatmap", "activity", "build", "oss", "agent",
-                 "repo-sagarithm-kit", "repo-clint", "repo-openhuman"]:
+                 "repo-opensource", "repo-clint", "repo-openhuman"]:
         src_f = os.path.join(OUT, f"{name}-dark.svg")
         dst_f = os.path.join(OUT, f"{name}.svg")
         if os.path.exists(src_f):
